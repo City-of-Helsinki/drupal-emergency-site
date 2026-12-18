@@ -4494,16 +4494,16 @@
         },
         {
             "name": "drupal/hdbt",
-            "version": "6.24.4",
+            "version": "6.24.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/City-of-Helsinki/drupal-hdbt.git",
-                "reference": "c0ce04af12bed30b5ee6dccbf878d73474214285"
+                "reference": "b9ef94989d9cfad37b5d6cc19b6f07c10895ce24"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/City-of-Helsinki/drupal-hdbt/zipball/c0ce04af12bed30b5ee6dccbf878d73474214285",
-                "reference": "c0ce04af12bed30b5ee6dccbf878d73474214285",
+                "url": "https://api.github.com/repos/City-of-Helsinki/drupal-hdbt/zipball/b9ef94989d9cfad37b5d6cc19b6f07c10895ce24",
+                "reference": "b9ef94989d9cfad37b5d6cc19b6f07c10895ce24",
                 "shasum": ""
             },
             "require": {
@@ -4522,11 +4522,11 @@
                 "Drupal"
             ],
             "support": {
-                "source": "https://github.com/City-of-Helsinki/drupal-hdbt/tree/6.24.4",
+                "source": "https://github.com/City-of-Helsinki/drupal-hdbt/tree/6.24.8",
                 "issues": "https://github.com/City-of-Helsinki/drupal-hdbt/issues"
             },
-            "time": "2026-12-16T16:37:26+00:00",
-            "published-time": "2026-12-16T16:38:17+00:00"
+            "time": "2026-12-18T13:03:41+00:00",
+            "published-time": "2026-12-18T13:04:28+00:00"
         },
         {
             "name": "drupal/hdbt_admin",
@@ -4811,16 +4811,16 @@
         },
         {
             "name": "drupal/helfi_platform_config",
-            "version": "5.7.6",
+            "version": "5.7.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/City-of-Helsinki/drupal-helfi-platform-config.git",
-                "reference": "761e11dec7284eb5f5245bf10fb342da6c682877"
+                "reference": "512c626d478a5ff3fdcd3fe26e4cfd2fd8c173b3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/City-of-Helsinki/drupal-helfi-platform-config/zipball/761e11dec7284eb5f5245bf10fb342da6c682877",
-                "reference": "761e11dec7284eb5f5245bf10fb342da6c682877",
+                "url": "https://api.github.com/repos/City-of-Helsinki/drupal-helfi-platform-config/zipball/512c626d478a5ff3fdcd3fe26e4cfd2fd8c173b3",
+                "reference": "512c626d478a5ff3fdcd3fe26e4cfd2fd8c173b3",
                 "shasum": ""
             },
             "require": {
@@ -4957,11 +4957,11 @@
             ],
             "description": "HELfi platform config",
             "support": {
-                "source": "https://github.com/City-of-Helsinki/drupal-helfi-platform-config/tree/5.7.6",
+                "source": "https://github.com/City-of-Helsinki/drupal-helfi-platform-config/tree/5.7.8",
                 "issues": "https://github.com/City-of-Helsinki/drupal-helfi-platform-config/issues"
             },
-            "time": "2026-12-17T10:37:12+00:00",
-            "published-time": "2026-12-17T10:38:48+00:00"
+            "time": "2026-12-18T13:04:31+00:00",
+            "published-time": "2026-12-18T13:05:33+00:00"
         },
         {
             "name": "drupal/helfi_tpr",
@@ -10155,16 +10155,16 @@
         },
         {
             "name": "mck89/peast",
-            "version": "v1.18.3",
+            "version": "v1.18.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mck89/peast.git",
-                "reference": "53b82702c25d709b4d51d10709412e090f6eb878"
+                "reference": "2fd11feda82a8ba9af6fb5723f1da1c3f5792eac"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mck89/peast/zipball/53b82702c25d709b4d51d10709412e090f6eb878",
-                "reference": "53b82702c25d709b4d51d10709412e090f6eb878",
+                "url": "https://api.github.com/repos/mck89/peast/zipball/2fd11feda82a8ba9af6fb5723f1da1c3f5792eac",
+                "reference": "2fd11feda82a8ba9af6fb5723f1da1c3f5792eac",
                 "shasum": ""
             },
             "require": {
@@ -10178,7 +10178,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "1.18.3-dev"
+                    "dev-master": "1.18.4-dev"
                 }
             },
             "autoload": {
@@ -10199,10 +10199,10 @@
             "description": "Peast is PHP library that generates AST for JavaScript code",
             "support": {
                 "issues": "https://github.com/mck89/peast/issues",
-                "source": "https://github.com/mck89/peast/tree/v1.18.3"
+                "source": "https://github.com/mck89/peast/tree/v1.18.4"
             },
-            "time": "2026-11-25T12:29:06+00:00",
-            "published-time": "2026-11-25T12:30:02+00:00"
+            "time": "2026-12-18T07:27:59+00:00",
+            "published-time": "2026-12-18T07:30:04+00:00"
         },
         {
             "name": "mglaman/composer-drupal-lenient",
@@ -17721,16 +17721,16 @@
         },
         {
             "name": "composer/xdebug-handler",
-            "version": "3.1.0",
+            "version": "3.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/composer/xdebug-handler.git",
-                "reference": "9ade436e94b5a869a88b8306d993c25538d3b478"
+                "reference": "8a9661d2e7868e86a1f1233bbfee5808ca69505a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/composer/xdebug-handler/zipball/9ade436e94b5a869a88b8306d993c25538d3b478",
-                "reference": "9ade436e94b5a869a88b8306d993c25538d3b478",
+                "url": "https://api.github.com/repos/composer/xdebug-handler/zipball/8a9661d2e7868e86a1f1233bbfee5808ca69505a",
+                "reference": "8a9661d2e7868e86a1f1233bbfee5808ca69505a",
                 "shasum": ""
             },
             "require": {
@@ -17767,7 +17767,7 @@
             "support": {
                 "irc": "ircs://irc.libera.chat:6697/composer",
                 "issues": "https://github.com/composer/xdebug-handler/issues",
-                "source": "https://github.com/composer/xdebug-handler/tree/3.1.0"
+                "source": "https://github.com/composer/xdebug-handler/tree/3.1.1"
             },
             "funding": [
                 {
@@ -17779,8 +17779,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-25T19:20:28+00:00",
-            "published-time": "2026-11-25T19:31:20+00:00"
+            "time": "2026-12-15T11:02:00+00:00",
+            "published-time": "2026-12-15T11:27:50+00:00"
         },
         {
             "name": "dealerdirect/phpcodesniffer-composer-installer",
